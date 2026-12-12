@@ -1,0 +1,3 @@
+scenario,probes,replies,first_new_handshake_s,first_mismatch_s,last_success_s,first_failure_s
+both-off,47,47,124,,239,
+one-off,72,56,114,177,286,292

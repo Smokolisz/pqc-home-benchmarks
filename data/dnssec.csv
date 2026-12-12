@@ -1,0 +1,5 @@
+case,resolver,status,ad,response_bytes
+valid,experimental,NOERROR,0,2563
+valid,comparison,NOERROR,1,2563
+invalid,experimental,NOERROR,0,2567
+invalid,comparison,SERVFAIL,0,137

@@ -1,0 +1,6 @@
+device,profile,MB_per_s
+desktop,native,146.92437
+sbc,native,193.34959
+sbc,baseline,193.56815
+sbc,no-sha,100.46771
+sbc,no-sha-neon,83.28439

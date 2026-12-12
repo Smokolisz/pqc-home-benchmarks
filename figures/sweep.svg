@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img">
+<title>An extra certificate can cost almost a round trip</title><desc>ML-DSA-65 chain minus leaf. Each point shows the median of 100 paired differences.</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="38.00" y="36.00" font-size="14" fill="#006c77" font-weight="700" text-anchor="start">01   /   TLS 1.3   /   CERTIFICATE CHAIN</text>
+<text x="38.00" y="76.00" font-size="27" fill="#142e43" font-weight="700" text-anchor="start">An extra certificate can cost almost a round trip</text>
+<text x="38.00" y="105.00" font-size="16" fill="#496277" font-weight="400" text-anchor="start">ML-DSA-65 chain minus leaf. Each point shows the median of 100 paired differences.</text>
+<line x1="86.00" y1="425.00" x2="772.00" y2="425.00" stroke="#496277" stroke-width="1"/>
+<text x="72.00" y="430.00" font-size="14" fill="#496277" font-weight="400" text-anchor="end">0</text>
+<line x1="86.00" y1="356.25" x2="772.00" y2="356.25" stroke="#dce6ec" stroke-width="1"/>
+<text x="72.00" y="361.25" font-size="14" fill="#496277" font-weight="400" text-anchor="end">25</text>
+<line x1="86.00" y1="287.50" x2="772.00" y2="287.50" stroke="#dce6ec" stroke-width="1"/>
+<text x="72.00" y="292.50" font-size="14" fill="#496277" font-weight="400" text-anchor="end">50</text>
+<line x1="86.00" y1="218.75" x2="772.00" y2="218.75" stroke="#dce6ec" stroke-width="1"/>
+<text x="72.00" y="223.75" font-size="14" fill="#496277" font-weight="400" text-anchor="end">75</text>
+<line x1="86.00" y1="150.00" x2="772.00" y2="150.00" stroke="#dce6ec" stroke-width="1"/>
+<text x="72.00" y="155.00" font-size="14" fill="#496277" font-weight="400" text-anchor="end">100</text>
+<text x="86.00" y="467.00" font-size="14" fill="#496277" font-weight="400" text-anchor="middle">0</text>
+<text x="120.25" y="467.00" font-size="14" fill="#496277" font-weight="400" text-anchor="middle">5</text>
+<text x="154.50" y="467.00" font-size="14" fill="#496277" font-weight="400" text-anchor="middle">10</text>
+<text x="257.25" y="467.00" font-size="14" fill="#496277" font-weight="400" text-anchor="middle">25</text>
+<text x="428.50" y="467.00" font-size="14" fill="#496277" font-weight="400" text-anchor="middle">50</text>
+<text x="771.00" y="467.00" font-size="14" fill="#496277" font-weight="400" text-anchor="middle">100</text>
+<text x="40.00" y="133.00" font-size="14" fill="#142e43" font-weight="700" text-anchor="start">Extra TLS time (ms)</text>
+<text x="428.00" y="498.00" font-size="15" fill="#142e43" font-weight="700" text-anchor="middle">Added round-trip delay (ms)</text>
+<polyline points="86.00,424.83 120.25,425.08 154.50,425.40 257.25,424.82 428.50,425.25 771.00,424.79" fill="none" stroke="#006c77" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="120.25" cy="425.08" r="5" stroke="white" stroke-width="1.5" fill="#006c77"/>
+<circle cx="154.50" cy="425.40" r="5" stroke="white" stroke-width="1.5" fill="#006c77"/>
+<circle cx="257.25" cy="424.82" r="5" stroke="white" stroke-width="1.5" fill="#006c77"/>
+<circle cx="428.50" cy="425.25" r="5" stroke="white" stroke-width="1.5" fill="#006c77"/>
+<circle cx="771.00" cy="424.79" r="5" stroke="white" stroke-width="1.5" fill="#006c77"/>
+<text x="793.00" y="419.79" font-size="14" fill="#006c77" font-weight="700" text-anchor="start">IW20</text>
+<text x="793.00" y="445.79" font-size="20" fill="#006c77" font-weight="700" text-anchor="start">0.08 ms</text>
+<polyline points="86.00,424.56 120.25,416.51 154.50,403.27 257.25,361.31 428.50,293.28 771.00,155.16" fill="none" stroke="#b54717" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="120.25" cy="416.51" r="5" stroke="white" stroke-width="1.5" fill="#b54717"/>
+<circle cx="154.50" cy="403.27" r="5" stroke="white" stroke-width="1.5" fill="#b54717"/>
+<circle cx="257.25" cy="361.31" r="5" stroke="white" stroke-width="1.5" fill="#b54717"/>
+<circle cx="428.50" cy="293.28" r="5" stroke="white" stroke-width="1.5" fill="#b54717"/>
+<circle cx="771.00" cy="155.16" r="5" stroke="white" stroke-width="1.5" fill="#b54717"/>
+<text x="793.00" y="150.16" font-size="14" fill="#b54717" font-weight="700" text-anchor="start">IW10</text>
+<text x="793.00" y="176.16" font-size="20" fill="#b54717" font-weight="700" text-anchor="start">98.12 ms</text>
+<circle cx="86.00" cy="424.56" r="5" stroke="white" stroke-width="1.5" fill="#142e43"/>
+<text x="86.00" y="194.00" font-size="15" fill="#496277" font-weight="400" text-anchor="start">At zero added delay</text>
+<text x="86.00" y="220.00" font-size="16" fill="#b54717" font-weight="700" text-anchor="start">IW10   +0.16 ms</text>
+<text x="86.00" y="243.00" font-size="16" fill="#006c77" font-weight="700" text-anchor="start">IW20   +0.06 ms</text>
+</g>
+</svg>

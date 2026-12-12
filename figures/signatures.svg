@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="541" viewBox="0 0 960 541" role="img">
+<title>Signature lengths span two orders of magnitude</title><desc>Largest signature in each native single-board signing run. The message was 1,024 bytes.</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="38.00" y="36.00" font-size="14" fill="#006c77" font-weight="700" text-anchor="start">05   /   SIGNATURES   /   MESSAGE SIZE</text>
+<text x="38.00" y="76.00" font-size="27" fill="#142e43" font-weight="700" text-anchor="start">Signature lengths span two orders of magnitude</text>
+<text x="38.00" y="105.00" font-size="16" fill="#496277" font-weight="400" text-anchor="start">Largest signature in each native single-board signing run. The message was 1,024 bytes.</text>
+<text x="38.00" y="154.00" font-size="15" fill="#142e43" font-weight="600" text-anchor="start">Ed25519</text>
+<line x1="298.00" y1="149.00" x2="768.00" y2="149.00" stroke="#eff4f7" stroke-width="18"/>
+<line x1="298.00" y1="149.00" x2="299.67" y2="149.00" stroke="#305999" stroke-width="18"/>
+<text x="915.00" y="155.00" font-size="16" fill="#305999" font-weight="700" text-anchor="end">64 B</text>
+<text x="38.00" y="201.00" font-size="15" fill="#142e43" font-weight="600" text-anchor="start">ECDSA-P256</text>
+<line x1="298.00" y1="196.00" x2="768.00" y2="196.00" stroke="#eff4f7" stroke-width="18"/>
+<line x1="298.00" y1="196.00" x2="299.88" y2="196.00" stroke="#305999" stroke-width="18"/>
+<text x="915.00" y="202.00" font-size="16" fill="#305999" font-weight="700" text-anchor="end">72 B</text>
+<text x="38.00" y="248.00" font-size="15" fill="#142e43" font-weight="600" text-anchor="start">ECDSA-P384</text>
+<line x1="298.00" y1="243.00" x2="768.00" y2="243.00" stroke="#eff4f7" stroke-width="18"/>
+<line x1="298.00" y1="243.00" x2="300.72" y2="243.00" stroke="#305999" stroke-width="18"/>
+<text x="915.00" y="249.00" font-size="16" fill="#305999" font-weight="700" text-anchor="end">104 B</text>
+<text x="38.00" y="295.00" font-size="15" fill="#142e43" font-weight="600" text-anchor="start">ML-DSA-44</text>
+<line x1="298.00" y1="290.00" x2="768.00" y2="290.00" stroke="#eff4f7" stroke-width="18"/>
+<line x1="298.00" y1="290.00" x2="361.19" y2="290.00" stroke="#305999" stroke-width="18"/>
+<text x="915.00" y="296.00" font-size="16" fill="#305999" font-weight="700" text-anchor="end">2,420 B</text>
+<text x="38.00" y="342.00" font-size="15" fill="#142e43" font-weight="600" text-anchor="start">ML-DSA-65</text>
+<line x1="298.00" y1="337.00" x2="768.00" y2="337.00" stroke="#eff4f7" stroke-width="18"/>
+<line x1="298.00" y1="337.00" x2="384.40" y2="337.00" stroke="#305999" stroke-width="18"/>
+<text x="915.00" y="343.00" font-size="16" fill="#305999" font-weight="700" text-anchor="end">3,309 B</text>
+<text x="38.00" y="389.00" font-size="15" fill="#142e43" font-weight="600" text-anchor="start">ML-DSA-87</text>
+<line x1="298.00" y1="384.00" x2="768.00" y2="384.00" stroke="#eff4f7" stroke-width="18"/>
+<line x1="298.00" y1="384.00" x2="418.82" y2="384.00" stroke="#305999" stroke-width="18"/>
+<text x="915.00" y="390.00" font-size="16" fill="#305999" font-weight="700" text-anchor="end">4,627 B</text>
+<text x="38.00" y="436.00" font-size="15" fill="#142e43" font-weight="600" text-anchor="start">SLH-DSA-SHA2-128s</text>
+<line x1="298.00" y1="431.00" x2="768.00" y2="431.00" stroke="#eff4f7" stroke-width="18"/>
+<line x1="298.00" y1="431.00" x2="503.13" y2="431.00" stroke="#305999" stroke-width="18"/>
+<text x="915.00" y="437.00" font-size="16" fill="#305999" font-weight="700" text-anchor="end">7,856 B</text>
+<text x="38.00" y="483.00" font-size="15" fill="#142e43" font-weight="600" text-anchor="start">SLH-DSA-SHA2-128f</text>
+<line x1="298.00" y1="478.00" x2="768.00" y2="478.00" stroke="#eff4f7" stroke-width="18"/>
+<line x1="298.00" y1="478.00" x2="744.19" y2="478.00" stroke="#305999" stroke-width="18"/>
+<text x="915.00" y="484.00" font-size="16" fill="#305999" font-weight="700" text-anchor="end">17,088 B</text>
+</g>
+</svg>

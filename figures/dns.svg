@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="306" viewBox="0 0 960 306" role="img">
+<title>Pausing TCP reuse shortened lookups on this path</title><desc>Median wall time across 16 queries per phase. The same test cases ran in each phase.</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="38.00" y="36.00" font-size="14" fill="#006c77" font-weight="700" text-anchor="start">06   /   DNS   /   RESOLVER TEST</text>
+<text x="38.00" y="76.00" font-size="27" fill="#142e43" font-weight="700" text-anchor="start">Pausing TCP reuse shortened lookups on this path</text>
+<text x="38.00" y="105.00" font-size="16" fill="#496277" font-weight="400" text-anchor="start">Median wall time across 16 queries per phase. The same test cases ran in each phase.</text>
+<text x="38.00" y="154.00" font-size="15" fill="#142e43" font-weight="600" text-anchor="start">A / reuse on</text>
+<line x1="298.00" y1="149.00" x2="768.00" y2="149.00" stroke="#eff4f7" stroke-width="18"/>
+<line x1="298.00" y1="149.00" x2="695.98" y2="149.00" stroke="#b54717" stroke-width="18"/>
+<text x="915.00" y="155.00" font-size="16" fill="#b54717" font-weight="700" text-anchor="end">3,133 ms</text>
+<text x="38.00" y="201.00" font-size="15" fill="#142e43" font-weight="600" text-anchor="start">B / reuse off</text>
+<line x1="298.00" y1="196.00" x2="768.00" y2="196.00" stroke="#eff4f7" stroke-width="18"/>
+<line x1="298.00" y1="196.00" x2="305.88" y2="196.00" stroke="#006c77" stroke-width="18"/>
+<text x="915.00" y="202.00" font-size="16" fill="#006c77" font-weight="700" text-anchor="end">62 ms</text>
+<text x="38.00" y="248.00" font-size="15" fill="#142e43" font-weight="600" text-anchor="start">A2 / reuse on</text>
+<line x1="298.00" y1="243.00" x2="768.00" y2="243.00" stroke="#eff4f7" stroke-width="18"/>
+<line x1="298.00" y1="243.00" x2="750.34" y2="243.00" stroke="#b54717" stroke-width="18"/>
+<text x="915.00" y="249.00" font-size="16" fill="#b54717" font-weight="700" text-anchor="end">3,561 ms</text>
+</g>
+</svg>

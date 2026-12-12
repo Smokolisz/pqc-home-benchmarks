@@ -1,0 +1,16 @@
+device,profile,round,kB_per_s
+desktop,native,1,146670.79
+desktop,native,2,146924.37
+desktop,native,3,147498.07
+sbc,native,1,178708.36
+sbc,baseline,1,193189.59
+sbc,no-sha,1,100444.74
+sbc,no-sha-neon,1,83284.39
+sbc,native,2,193925.7
+sbc,baseline,2,193568.15
+sbc,no-sha,2,100484.65
+sbc,no-sha-neon,2,79799.17
+sbc,native,3,193349.59
+sbc,baseline,3,193965.87
+sbc,no-sha,3,100467.71
+sbc,no-sha-neon,3,83387.16

@@ -1,0 +1,6 @@
+mode,replies,median_ms,p95_ms
+ethernet,100,0.1815,0.3602
+rosenpass,100,0.396,0.47815
+rosenpass-continuous,725,0.417,1.738
+static-psk,100,0.396,0.44995
+wireguard,100,0.359,0.76325

@@ -1,0 +1,5 @@
+variant,n,median_ms,p95_ms,cert_der_bytes,client_hello_bytes,server_hello_bytes,encrypted_extensions_bytes,certificate_bytes,certificate_verify_bytes,server_finished_bytes,client_finished_bytes,handshake_bytes,signature_bytes,frame_bytes,tcp_payload_bytes
+A,100,1.1978695,1.4422322,471,192,122,16,484,79,52,52,997,71,2093,1177
+B,100,1.4994535,1.7063853,471,1368,1210,6,484,79,52,52,3251,71,4347,3431
+C,100,2.871994,5.48387705,5597,192,122,16,5610,3317,52,52,9361,3309,10853,9541
+D,100,3.115824,6.120678,5597,1368,1210,6,5610,3317,52,52,11615,3309,13107,11795
